@@ -8,6 +8,9 @@
 > **已提交的渠道保留**（它们零成本且是免费端点 `scan_public_repo` 的发现路径），
 > 但**不再新开目录提交、不再为 A 评分（Glama 工具面扩写）投工时、不付费买位**。
 > 以后要复活这条线，唯一有差异的方向是「持续监控已接入的 MCP server 是否变坏」。
+> **2026-11-29 周集成**：`state/growth_tasks.json` 里 5 项 MCP 分发任务（study / lobehub /
+> mcpmarket / smithery / partner-1）已全部置 `blocked` 并写明复活条件，`pending=0`；
+> 每日 11:20 的增长作业不会再自行推进这条线（队列空时它只给建议、不执行）。
 
 我们上架的条目身份（registry name 不可改，只能改 title/description）：
 - name: `top.web3project/mcp-audit`
